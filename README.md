@@ -7,6 +7,7 @@ A responsive, static developer portfolio built with HTML, CSS and JavaScript. De
 2. Replace `YOUR_EMAIL@example.com` with a professional email address.
 3. Add confirmed project names, descriptions, technologies and repository links.
 4. Add a profile photo if you want one.
+5. Add repository links for MoodDraft, Flight & Airport Management System, Spy Alert Alarm and Quiz Management System when available.
 5. Add certifications and graduation year only after verifying the details.
 
 ## Publish with GitHub Pages
