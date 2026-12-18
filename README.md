@@ -1,23 +1,21 @@
-# Vishav Bharti — Developer Portfolio
+# Vishav Bharti — Developer Portfolio 2.0
 
-A responsive, static developer portfolio built with HTML, CSS and JavaScript. Designed for free hosting on GitHub Pages.
+Responsive portfolio for GitHub Pages, built with HTML, CSS and vanilla JavaScript.
 
-## Before publishing
-1. Replace the placeholder GitHub and LinkedIn links in `index.html`.
-2. Replace `YOUR_EMAIL@example.com` with a professional email address.
-3. Add confirmed project names, descriptions, technologies and repository links.
-4. Add a profile photo if you want one.
-5. Add repository links for MoodDraft, Flight & Airport Management System, Spy Alert Alarm and Quiz Management System when available.
-5. Add certifications and graduation year only after verifying the details.
+## Files
+- `index.html` — page content, metadata and Person structured data
+- `style.css` — responsive dark navy / neon green design
+- `script.js` — typing effect, scroll reveals and back-to-top interaction
+- `robots.txt` and `sitemap.xml` — basic search-engine discovery files
+- `Vishav-Bharti-Resume.pdf` — optional downloadable resume (add your PDF with this exact filename)
+- `profile.jpg` — optional profile photograph (to be added after choosing a photo)
 
-## Publish with GitHub Pages
-1. Create a public GitHub repository named exactly `YOUR-USERNAME.github.io`.
-2. Upload `index.html`, `style.css`, `script.js` and `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select **main** and **/(root)**, then save.
-6. Wait for deployment, then visit `https://YOUR-USERNAME.github.io`.
+## Publish updates
+Upload the updated files to the root of `https://github.com/Vishav1301/vishav1301.github.io` and commit to `main`. GitHub Pages deployment remains configured through the existing `main` branch / root folder.
 
-GitHub's official guide: https://docs.github.com/en/pages/quickstart
+## Personal photo
+The hero currently has a designed VB placeholder. To use a real photo, add your chosen image as `profile.jpg` in the repository root, then replace the `.profile-placeholder` element in `index.html` with:
+`<img class="profile-photo" src="profile.jpg" alt="Portrait of Vishav Bharti">`
 
-Note: GitHub Pages sites are public. Do not publish private phone numbers, home addresses, student IDs, passwords or other sensitive information.
+## Resume
+Add your latest resume PDF to the repository root named `Vishav-Bharti-Resume.pdf` for the Download Resume button to work.
